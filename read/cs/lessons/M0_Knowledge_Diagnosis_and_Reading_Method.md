@@ -1,4 +1,4 @@
-# M0 · 第一课：怎样理解一个软件问题，以及怎样判断自己已经学会
+# 第 0 课（M0）· 怎样理解一个软件问题，以及怎样判断自己已经学会
 
 2026-12-04 · 配套[总学习计划](../Personal_CS_Engineering_Fast_Track.md)与[逐课阅读大纲](../Personal_CS_Engineering_Course_Syllabus.md)
 

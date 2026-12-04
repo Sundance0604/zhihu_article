@@ -159,7 +159,7 @@ M10 的阅读主线为 MIT Missing Semester、Microsoft WSL、Docker 与 Freqtra
 
 ### M0 — 快速诊断与安全预检（1 小时）
 
-**完整讲义**　[第一课：知识诊断与阅读方法](lessons/M0_Knowledge_Diagnosis_and_Reading_Method.md)。
+**完整讲义**　[第 0 课（M0）：知识诊断与阅读方法](lessons/M0_Knowledge_Diagnosis_and_Reading_Method.md)。
 
 **来源**：R1（知识领域），R6（风险分类），R13（凭据处置）。
 
@@ -172,6 +172,8 @@ M10 的阅读主线为 MIT Missing Semester、Microsoft WSL、Docker 与 Freqtra
 **产出**：一页现状矩阵（已会 / 待补 / 暂缓）；一个不包含凭据值的安全检查清单。任何安全修复另行授权，不自动修改仓库。
 
 ### M1 — Software Engineering：软件架构与接口设计（3 小时）
+
+**完整讲义**　[第 1 课（M1）：软件架构与接口设计](lessons/M1_Software_Architecture_and_Interface_Design.md)。
 
 **课程依据**：R2 SWEBOK Ch.1 Requirements、Ch.2 Architecture、Ch.3 Design、Ch.4 Construction；R4 Ch.1–2、5；R11 FastAPI。
 

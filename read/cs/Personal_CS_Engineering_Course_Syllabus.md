@@ -4,13 +4,15 @@
 
 ## M0　知识诊断与阅读方法 · 1 小时
 
-**完整讲义**　[第一课：怎样理解一个软件问题，以及怎样判断自己已经学会](lessons/M0_Knowledge_Diagnosis_and_Reading_Method.md)。讲义逐步解释概念与测试代码，附诊断题和可填写的知识现状表。
+**完整讲义**　[第 0 课（M0）：怎样理解一个软件问题，以及怎样判断自己已经学会](lessons/M0_Knowledge_Diagnosis_and_Reading_Method.md)。讲义逐步解释概念与测试代码，附诊断题和可填写的知识现状表。
 
 - **选读**　浏览 CS2023 报告里的 SE、PDC、DM、SEC 四个知识领域，用章节标题定位旧知识。再浏览 SWEBOK 的需求、设计、测试与运维目录，区分一个问题属于哪个环节。[CS2023 报告](https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm) · [SWEBOK 分章目录](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics)
 - **知识与验收**　从接口、并发、事务、授权、重试五个词中任选三个。每个词给出一个适用条件、一个反例、一种观察结果的方法。能举例但说不清条件的主题标记为待补。
 - **案例选取**　抽看一条测试断言和一段产品说明，判断它们各自能支持什么结论。[Ariadne 材料](#ariadne)
 
 ## M1　软件架构与接口设计 · 3 小时
+
+**完整讲义**　[第 1 课（M1）：软件架构与接口设计](lessons/M1_Software_Architecture_and_Interface_Design.md)。从需求和契约展开到抽象、不变量、模块与状态，进一步讨论错误、兼容性与架构取舍，附真实调用链和完整设计练习。
 
 - **选读**　先读 MIT 6.031 的 Specifications，重点看前置条件、后置条件、调用者和实现者的责任。用 SWEBOK 第 1–3 章的需求、架构、设计目录补全视角。DDIA 第二版第 1–2 章选读架构取舍和非功能需求，第 5 章按需查接口演进。[MIT 6.031 · Specifications](https://web.mit.edu/6.031/www/sp21/classes/06-specifications/) · [SWEBOK](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) · [DDIA 第二版](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)
 - **知识与验收**　需求到契约、内聚与耦合、状态归属、错误语义、兼容性。给一个查询接口增加结果字段，再改变已有字段的含义，分别判断哪些调用者会受影响，以及应在哪一层捕获错误。
