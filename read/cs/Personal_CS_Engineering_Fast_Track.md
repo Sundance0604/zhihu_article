@@ -159,6 +159,8 @@ M10 的阅读主线为 MIT Missing Semester、Microsoft WSL、Docker 与 Freqtra
 
 ### M0 — 快速诊断与安全预检（1 小时）
 
+**完整讲义**　[第一课：知识诊断与阅读方法](lessons/M0_Knowledge_Diagnosis_and_Reading_Method.md)。
+
 **来源**：R1（知识领域），R6（风险分类），R13（凭据处置）。
 
 - P0：让 AI 仅依据现有项目的 README、目录、公开或已授权代码，列出已使用技术、测试方式、数据来源、运行边界、已知局限；明确哪些只是文档陈述、哪些经源码/测试验证。

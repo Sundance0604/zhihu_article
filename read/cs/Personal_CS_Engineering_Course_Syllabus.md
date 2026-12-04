@@ -4,6 +4,8 @@
 
 ## M0　知识诊断与阅读方法 · 1 小时
 
+**完整讲义**　[第一课：怎样理解一个软件问题，以及怎样判断自己已经学会](lessons/M0_Knowledge_Diagnosis_and_Reading_Method.md)。讲义逐步解释概念与测试代码，附诊断题和可填写的知识现状表。
+
 - **选读**　浏览 CS2023 报告里的 SE、PDC、DM、SEC 四个知识领域，用章节标题定位旧知识。再浏览 SWEBOK 的需求、设计、测试与运维目录，区分一个问题属于哪个环节。[CS2023 报告](https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm) · [SWEBOK 分章目录](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics)
 - **知识与验收**　从接口、并发、事务、授权、重试五个词中任选三个。每个词给出一个适用条件、一个反例、一种观察结果的方法。能举例但说不清条件的主题标记为待补。
 - **案例选取**　抽看一条测试断言和一段产品说明，判断它们各自能支持什么结论。[Ariadne 材料](#ariadne)
